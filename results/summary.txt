@@ -1,0 +1,23 @@
+Train students: 3257  Test students: 2999
+Withdrawal rate (test): 11.1%
+
+State means (what each hidden state looks like):
+            log_clicks  active_days  log_resources  clicks/week (approx)
+disengaged        0.00         0.00           0.00                   0.0
+drifting          2.42         1.53           1.41                  10.0
+engaged           4.11         4.03           2.18                  60.0
+
+Week-to-week transition probabilities (row -> column):
+            disengaged  drifting  engaged
+disengaged        0.58      0.32     0.10
+drifting          0.27      0.51     0.22
+engaged           0.06      0.22     0.72
+
+Withdrawal rate in test set by state in week 7:
+  not disengaged: 9.5%
+  disengaged:     14.6%
+
+                   signal  test AUC (2014 cohorts)
+baseline (activity level)                    0.589
+               HMM states                    0.587
+                 combined                    0.592
