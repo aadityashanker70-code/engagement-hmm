@@ -83,4 +83,4 @@ Fitting takes about a minute on a laptop.
 
 ## About
 
-Aaditya Shankar Majumder. Assistant Professor of UX Design & Research, Amity University; MSc User Experience Engineering, Goldsmiths, University of London. Written in Python with the help of an AI coding assistant. I can explain and modify every part of it.
+Aaditya Shankar Majumder. Assistant Professor of UX Design & Research, Amity University; MSc User Experience Engineering, Goldsmiths, University of London.
